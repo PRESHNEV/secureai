@@ -1,0 +1,12 @@
+﻿# Python runtime and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Large datasets and generated artifacts
+/data/
+/outputs/
+*.joblib
+*.csv
+secureai.zip
